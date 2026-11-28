@@ -162,6 +162,13 @@ li.mysurname {
     line-height: 2em;
     color: rgb(0, 66, 128);
 }
+li.myheadline {
+    display: block;
+    font-size: 1.1em;
+    line-height: 1.4em;
+    margin-bottom: 6px;
+    color: rgb(0, 66, 128);
+}
 li.menulink {
     font-size: 1.3em;
     line-height: 1.4em;
@@ -197,6 +204,11 @@ img {
         display: block;
         font-size: 1.4em;
         line-height: 1.6em;
+    }
+    nav li.myheadline {
+        font-size: 0.95em;
+        line-height: 1.35em;
+        margin-bottom: 8px;
     }
     nav li.menulink {
         display: inline-block;
