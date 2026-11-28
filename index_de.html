@@ -1,410 +1,340 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>cppDev - C++ Developer - Software Engineering - Pierre Voigtländer</title>
-        <!-- link to main stylesheet -->
-        <link rel="stylesheet" type="text/css" href="./css/main.css">
+        <link rel="stylesheet" href="./css/main.css">
         <link rel="icon" href="https://jeanrep.github.io/favicon.png">
     </head>
-    <body>
-        <nav class="white">
-            <a name="top"></a>
-            <ul>
-                <li><table>
-                    <tr>
-                        <td rowspan="3"><li><a href="./index.html"><img src="./img/cppdeveloper_logo.png" alt="Home" width="160px"></a></li></td>
-                        <td></td>
-                    </tr>
-                    <tr>
-                         <td><li class="mytitle">DIPL.-INF. / B.Sc.</li></td>
-                    </tr>
-                    <tr>
-                        <td>
-                            <li class="mysurname">PIERRE VOIGTLÄNDER</li>
-                            <li class="myheadline">Senior Software Engineer | C++ | Qt | AI-Assisted Software Development</li>
-                            <li><a class="topimg" href="mailto:mail@cppdev.de"><img src="./img/links/email.png" alt="mail@cppdev.de" width="30"></a></li>
-                            <li><a class="topimg" href="https://github.com/jeanreP"><img src="./img/links/github.png" alt="github.com/jeanreP" width="30"></a></li>
-                            <li><a class="topimg" href="http://www.cppdev.de"><img src="./img/links/welt.svg" alt="www.cppdev.de" width="30"></a></li>
-                            <li><a class="topimg" href="http://www.linkedin.com/in/pierre-voigtlaender-cppdev"><img src="./img/links/linkedin.jpg" alt="linkedin.com/in/pierre-voigtlaender-cppdev" width="30"></a></li>
-                            <li><a class="topimg" href="./index_de.html#Kontakt"><img src="./img/links/mail.jpg" alt="Kontakt" width="30"></a></li>
-                            <li><a class="topimg" href="./index_de.html#Kontakt"><img src="./img/links/phone.png" alt="Kontakt" width="30"></a></li>
-                        </td>
-                    </tr>
-                </table></li>
-            </ul>
-            <div class="white">
-                <ul>
-                    <li class="menulinklang"><a class="menulinklang" href="./index.html">EN</a> | DE</li>
-                </ul>
-            </div>
-            <div class="blue">
-                <ul>
-                    <li class="menulink"><a class="menulink" href="./index_de.html#Kontakt">Kontakt</a></li>
-                    <li class="menulink"><a class="menulink" href="./index_de.html#Skills">Fähigkeiten</a></li>
-                    <li class="menulink"><a class="menulink" href="./index_de.html#Erfahrungen">Erfahrungen</a></li>
-                    <li class="menulink"><a class="menulink" href="./index_de.html#Ausbildung">Ausbildung</a></li>
-                    <li class="menulink"><a class="menulink" href="./index_de.html#Interessen">Interessen</a></li>
-                    <li class="menulink"><a class="menulink" href="./index_de.html#Impressum">Impressum</a></li>
-                </ul>
-            </div>
-        </nav>
-        <div class="white" >
-            <img style="float:left;margin-right:10px;margin-bottom:10px" src="./img/me.jpg" alt="Foto von Pierre Voigtländer" height="230">
-            <div class="whitewithheight">
-            <div class="intro">
-            <p>Seit Visual Studio 6 begleite ich die Entwicklung von C++, moderner Softwarearchitektur und agiler Softwareentwicklung über mehrere Technologiegenerationen hinweg.</p>
-            <p>Heute verändern Generative AI und Agentensysteme wie GitHub Copilot und Claude Code die Softwareentwicklung grundlegend.
-            In realen Projekten habe ich bereits erlebt, wie AI die Umsetzungsgeschwindigkeit erheblich steigern kann.
-            Dadurch verschiebt sich der Fokus zunehmend von der reinen Implementierung hin zu Requirements Engineering, Softwarearchitektur, Code Reviews und der Gestaltung effizienter Entwicklungsprozesse.</p>
-            <p>Ich unterstütze Unternehmen sowohl bei der Entwicklung komplexer Softwarelösungen als auch bei der Einführung AI-gestützter Entwicklungsprozesse und moderner Engineering-Workflows.</p>
-            </div>
-            <h3 class="menu">Schwerpunkte</h3>
-            <ul class="focus">
-                <li>Modern C++ (C++11 bis C++26)</li>
-                <li>Qt / QML</li>
-                <li>Software Architecture</li>
-                <li>Requirements Engineering</li>
-                <li>GitLab &amp; GitHub Workflows</li>
-                <li>GitHub Copilot &amp; Claude Code</li>
-                <li>AI-Assisted Software Development</li>
-                <li>Developer Productivity</li>
-            </ul>
-            </div>
-        </div>
-        <br><br>
-        <div class="white">
-            <a name="Kontakt"></a>
-            <h1 class="menu">Kontakt</h1>
+    <body id="top">
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+            <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+            <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+            <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+            <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+        </svg>
 
-            <p>Als freiberuflicher Senior Software Engineer unterstütze ich Ihre C++- und Qt-Projekte und helfe Ihrem Team bei der Einführung AI-gestützter Entwicklungsprozesse.
-               <br>Falls ich Ihr Interesse geweckt habe, können Sie mich kontaktieren unter:</p>
-               <table>
-                <tr>
-                    <td colspan="2"><div class="address">Dipl.-Inf. Pierre Voigtländer</div></td>
-                </tr>
-                <tr>
-                    <td><img src="./img/links/mail.jpg" alt="address" height="20"><br><br></td>
-                    <td><div class="address">Kothauer Str. 59<br>85053 Ingolstadt</div></td>
-                </tr>
-                <tr>
-                    <td><img src="./img/links/phone.png" alt="phone" height="20"></td>
-                    <td><div class="address">+49-162-5878472</div></td>
-                </tr>
-                <tr>
-                    <td><img src="./img/links/email.png" alt="email" height="20"></td>
-                    <td><div class="address"><a class="intext" href="mailto:mail@cppdev.de">mail@cppdev.de</a></div></td>
-                </tr>
-            </table>
-            <br>
-        </div>
-        <div class="bluetotop">
-            <a class="totop" href="./index_de.html#top"><img src="./img/links/arrow.png" alt="Kontakt" width="30px" height="17px" style="padding-left:10px"></a>
-        </div>
-        <div class="white">
-            <a name="Skills"></a>
-            <h1 class="menu">Fähigkeiten</h1>
+        <header class="site-header">
+            <div class="wrap">
+                <a class="brand" href="./index_de.html"><img src="./img/cppdeveloper_logo.png" alt="Home"></a>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#Kontakt">Kontakt</a></li>
+                        <li><a href="#Skills">Fähigkeiten</a></li>
+                        <li><a href="#Erfahrungen">Erfahrungen</a></li>
+                        <li><a href="#Ausbildung">Ausbildung</a></li>
+                        <li><a href="#Interessen">Interessen</a></li>
+                        <li><a href="#Impressum">Impressum</a></li>
+                    </ul>
+                </nav>
+                <div class="lang"><a href="./index.html">EN</a><span>DE</span></div>
+            </div>
+        </header>
 
-            <h2 class="menu">Technik</h2>
-            <ul class="focus stacklist">
-                <li><b>Entwicklungsumgebungen, Compiler &amp; AI-Assistenten:</b> Visual Studio Code, Visual Studio, KDevelop, Qt Creator, GCC, Visual C++, GitHub Copilot, Claude Code</li>
-                <li><b>Programmiersprachen:</b> C++, C, Python</li>
-                <li><b>Betriebssysteme:</b> Windows, Linux</li>
-                <li><b>Versionsverwaltung, Build &amp; CI:</b> Git, GitHub, GitLab, SVN, CMake, Conan, Jenkins</li>
-                <li><b>Dokumentation, Test &amp; Frameworks:</b> Doxygen, Sphinx, Catch2, GoogleTest (gtest), Qt, Qwt, ADTF</li>
-                <li><b>Projektmanagement &amp; Zusammenarbeit:</b> Jira, Bitbucket, GitLab, Confluence, Redmine, Trac</li>
-            </ul>
-            <div class="skillitem techstack">
-                <img src="./img/skills/200px-Visual_Studio_Code_1.35_icon.svg.png" alt="Visual Studio Code" style="padding-right:20px;padding-bottom:20px" height="60">
-                <img src="./img/skills/VS.jpg" alt="Visual Studio" height="100">
-                <img src="./img/skills/Crystal_Clear_app_kdevelop.svg.png" alt="KDevelop" height="110">
-                <img src="./img/skills/gcc.png" alt="GCC" style="padding-left:30px" height="70">
-                <img src="./img/skills/qtcreator.png" alt="Qt Creator">
-                <img src="./img/skills/github-copilot.svg" alt="GitHub Copilot">
-                <img src="./img/skills/claude-code-logo.svg" alt="Claude Code">
-                <br>
-                <img src="./img/skills/cpp_logo.png" alt="C++" height="150">
-                <img src="./img/skills/clang.png" alt="C" style="padding-bottom:15px" height="120">
-                <img src="./img/skills/python-logo@2x.png" alt="Python" style="padding-bottom:35px" height="80">
-                <br>
-                <img src="./img/skills/windows_logo_thumb1200_16-9.png" alt="Windows" style="padding-bottom:15px" height="90">
-                <img src="./img/skills/linux-logo.png" alt="Linux" height="120">
-                <br>
-                <img src="./img/skills/logo@2x.png" alt="Git" style="padding-right:20px" height="50">
-                <img src="./img/skills/svn-name-banner.jpg" alt="SVN" style="padding-right:20px" height="60">
-                <img src="./img/skills/Cmake-logo-header.png" alt="CMake" style="padding-right:20px" height="50">
-                <img src="./img/skills/logo-conan.svg" alt="Conan" style="padding-right:20px" height="50">
-                <img src="./img/skills/500px-Jenkins_logo_with_title.svg.png" alt="Jenkins" width="200">
-                <br>
-                <img src="./img/skills/doxygen.png" alt="Doxygen" style="padding-right:20px;padding-bottom:10px" height="40">
-                <img src="./img/skills/sphinxheader.png" alt="Sphinx" style="padding-right:20px;padding-bottom:10px" width="200">
-                <img src="./img/skills/catch2-logo-small.png" alt="Catch2" style="padding-right:20px" height="60">
-                <img src="./img/skills/Qt_logo_2016.svg.png" alt="Qt" style="padding-right:20px;padding-bottom:10px" width="60">
-                <img src="./img/skills/adtf_logo.png" alt="ADTF" style="padding-bottom:10px" width="200">
-                <br>
-                <img src="./img/skills/Jira_logo.png" alt="Jira" style="padding-bottom:20px" height="40">
-                <img src="./img/skills/bitbucket-atlassian-logo.svg" alt="Bitbucket" style="padding-bottom:20px" height="40">
-                <img src="./img/skills/confluence_logo_landing1.png" alt="Confluence" style="padding-bottom:20px" height="25">
-                <img src="./img/skills/redmine_logo_v1.png" alt="Redmine" height="70">
-                <img src="./img/skills/Trac_logo.svg" alt="Trac" width="200">
+        <section class="hero">
+            <div class="wrap">
+                <div>
+                    <p class="eyebrow">DIPL.-INF. / B.Sc.</p>
+                    <h1>Pierre Voigtländer</h1>
+                    <p class="headline">Senior Software Engineer | C++ | Qt | AI-Assisted Software Development</p>
+                    <div class="intro">
+                        <p>Seit Visual Studio 6 begleite ich die Entwicklung von C++, moderner Softwarearchitektur und agiler Softwareentwicklung über mehrere Technologiegenerationen hinweg.</p>
+                        <p>Heute verändern Generative AI und Agentensysteme wie GitHub Copilot und Claude Code die Softwareentwicklung grundlegend.
+                        In realen Projekten habe ich bereits erlebt, wie AI die Umsetzungsgeschwindigkeit erheblich steigern kann.
+                        Dadurch verschiebt sich der Fokus zunehmend von der reinen Implementierung hin zu Requirements Engineering, Softwarearchitektur, Code Reviews und der Gestaltung effizienter Entwicklungsprozesse.</p>
+                        <p>Ich unterstütze Unternehmen sowohl bei der Entwicklung komplexer Softwarelösungen als auch bei der Einführung AI-gestützter Entwicklungsprozesse und moderner Engineering-Workflows.</p>
+                    </div>
+                    <div class="actions">
+                        <a class="btn" href="#Kontakt"><svg width="18" height="18"><use href="#i-mail"/></svg>Kontakt</a>
+                        <a class="icon-btn" href="mailto:mail@cppdev.de" title="mail@cppdev.de" aria-label="mail@cppdev.de"><svg><use href="#i-mail"/></svg></a>
+                        <a class="icon-btn" href="#Kontakt" title="Kontakt" aria-label="Kontakt"><svg><use href="#i-phone"/></svg></a>
+                        <a class="icon-btn" href="https://github.com/jeanreP" title="github.com/jeanreP"><img src="./img/links/github.png" alt="github.com/jeanreP"></a>
+                        <a class="icon-btn" href="http://www.linkedin.com/in/pierre-voigtlaender-cppdev" title="linkedin.com/in/pierre-voigtlaender-cppdev"><img src="./img/links/linkedin.jpg" alt="linkedin.com/in/pierre-voigtlaender-cppdev"></a>
+                        <a class="icon-btn" href="http://www.cppdev.de" title="www.cppdev.de" aria-label="www.cppdev.de"><svg><use href="#i-globe"/></svg></a>
+                    </div>
+                    <div class="focus-areas">
+                        <h2>Schwerpunkte</h2>
+                        <ul class="chips">
+                            <li>Modern C++ (C++11 bis C++26)</li>
+                            <li>Qt / QML</li>
+                            <li>Software Architecture</li>
+                            <li>Requirements Engineering</li>
+                            <li>GitLab &amp; GitHub Workflows</li>
+                            <li>GitHub Copilot &amp; Claude Code</li>
+                            <li>AI-Assisted Software Development</li>
+                            <li>Developer Productivity</li>
+                        </ul>
+                    </div>
+                </div>
+                <figure class="portrait"><img src="./img/me.jpg" alt="Foto von Pierre Voigtländer"></figure>
             </div>
-            <br><br>
-        </div>
-        <div class="bluetotop">
-            <a class="totop" href="./index_de.html#top"><img src="./img/links/arrow.png" alt="Kontakt" width="30px" height="17px" style="padding-left:10px"></a>
-        </div>
-        <div class="white">
-            <a name="Erfahrungen"></a>
-            <h1 class="menu">Erfahrungen</h1>
+        </section>
 
-            <h2 class="menu">Software Projekt bei <a href="https://www.lipowsky.de/" class="intext" target="_blank">Lipowsky Industrie-Elektronik GmbH</a></h2>
-            <div class="skillitem">
-                <div class="expitem withimage">
-                    <div class="exptext">
-                    <h3 class="menu">seit März 2021</h3>
-                    <p>Weiterentwicklung der Toolsuite zur Ansteuerung der <a href="https://www.lipowsky.de/lipo/produkte/lin-und-can-systeme/" target="_blank">BabyLIN Produktfamilie</a>.
-                     </p>
-                     <div class="usedskills">
-                        (C++20) - Qt6, cmake, GoogleTest, doxygen, QtCreator, LIN, CAN, ARXML, Gitea Actions, GitHub Copilot
-                    </div>
-                    </div>
-                    <a class="expimage" href="./img/lip_sessionconfv3.png" target="_blank"><img src="./img/lip_sessionconfv3.png" alt="Screenshot von SessionConf V3 (LINWorks)"></a>
-                </div>
-            </div>
-            <h2 class="menu">Software Projekt bei <a href="https://www.digitalwerk.net" class="intext" target="_blank">Digitalwerk GmbH</a></h2>
-            <div class="skillitem">
-                <div class="expitem withimage">
-                    <div class="exptext">
-                    <h3 class="menu">Okt 2020 - Dez 2026</h3>
-                    <p>Entwicklung und Support von Komponenten für <a href="https://support.digitalwerk.net/adtf/v3/guides/index.html" target="_blank">ADTF (Automotive Data and Time-Triggered Framework)</a>, 
-                        ein C++ Simulation Framework, Rapid Prototyping-, Test- und Messwerkzeug.
-                     </p>
-                     <div class="usedskills">
-                        (C++20) - Qt5, Qwt, cmake, catch2, doxygen, QML, Linux, GitHub Copilot
-                    </div>
-                    </div>
-                    <a class="expimage" href="./img/adtf_launcher.png" target="_blank"><img src="./img/adtf_launcher.png" alt="Screenshot von ADTF mit Stream Display, Video View, Plot View und File Explorer"></a>
-                </div>
-            </div>
-            <h2 class="menu">Senior Software Entwickler bei <a href="https://www.audi.de" class="intext" target="_blank">AUDI AG</a></h2>
-            <div class="skillitem">
-                <div class="expitem">
-                    <h3 class="menu">Jan 2020 - Mai 2020</h3>
-                    <p>Product Owner von FEP SDK 2 und FEP SDK 3 (Functional Engineering Platform). FEP ist ein Simulationsframework zur Entwicklung von Verteilten Systemen, Test Applikationen und szenen-basierten Simulationen.
-                       Mehr Informationen sind zu finden unter: <a href="https://github.com/audi/fep3_sdk" target="_blank">FEP 3 SDK</a> und <a href="https://github.com/audi/fep_sdk" target="_blank">FEP 2 SDK</a>.
-                     </p>
-                     <div class="usedskills">
-                        (C++11, C++14) - Microsoft Visual C++ 2015, gcc4, gcc5, socket API, cmake, RTI DDS, FAST RTPS, googleTest
+        <section class="block alt" id="Kontakt">
+            <div class="wrap">
+                <h2 class="sec-title">Kontakt</h2>
+                <p class="lead">Als freiberuflicher Senior Software Engineer unterstütze ich Ihre C++- und Qt-Projekte und helfe Ihrem Team bei der Einführung AI-gestützter Entwicklungsprozesse.
+                   <br>Falls ich Ihr Interesse geweckt habe, können Sie mich kontaktieren unter:</p>
+                <div class="card">
+                    <p class="contact-name">Dipl.-Inf. Pierre Voigtländer</p>
+                    <div class="contact-grid">
+                        <div class="contact-item"><span class="ico"><svg><use href="#i-pin"/></svg></span><div><small>Adresse</small>Kothauer Str. 59<br>85053 Ingolstadt</div></div>
+                        <div class="contact-item"><span class="ico"><svg><use href="#i-phone"/></svg></span><div><small>Telefon</small><a href="tel:+491625878472">+49-162-5878472</a></div></div>
+                        <div class="contact-item"><span class="ico"><svg><use href="#i-mail"/></svg></span><div><small>E-Mail</small><a href="mailto:mail@cppdev.de">mail@cppdev.de</a></div></div>
                     </div>
                 </div>
             </div>
-            <h2 class="menu">Senior Software Entwickler bei <a href="https://www.linkedin.com/company/audi-electronics-venture-gmbh/?originalSubdomain=de" target="_blank" class="intext">AUDI Electronics Venture GmbH</a></h2>
-            <div class="skillitem">
-                <div class="expitem">
-                    <h3 class="menu">Jan 2017 - Dez 2019</h3>
-                    <p>Product Owner von FEP SDK 2 und FEP SDK 3 (Functional Engineering Platform). FEP ist ein Simulationsframework zur Entwicklung von Verteilten Systemen, Test Applikationen und szenen-basierten Simulationen.
-                        Mehr Informationen sind zu finden unter: <a href="https://github.com/audi/fep3_sdk" target="_blank">FEP 3 SDK</a> und <a href="https://github.com/audi/fep_sdk" target="_blank">FEP 2 SDK</a>.
-                    </p>
-                    <p>Product Owner und Software Architekt verschiedener Tool-Erweiterungen und Anbindungen unter Verwendung der FEP Signalübertragungstechnologie
-                        (FEP <a href="https://support.digitalwerk.net/adtf/v3/guides/index.html" target="_blank">ADTF</a>Interface, FEP Utilities to control the FEP System, FEP FMI Interface).
-                    </p>
-                     <div class="usedskills">
-                        (C++11, C++14) - Microsoft Visual C++ 2013, Microsoft Visual C++ 2015, gcc4, gcc5, socket API, cmake, RTI DDS, FAST RTPS, Qt5, googleTest
+        </section>
+
+        <section class="block" id="Skills">
+            <div class="wrap">
+                <h2 class="sec-title">Fähigkeiten</h2>
+                <h3 class="sub-title">Technik</h3>
+                <div class="stack-grid">
+                    <div class="card stack-card">
+                        <h4>Entwicklungsumgebungen, Compiler &amp; AI-Assistenten</h4>
+                        <ul class="chips"><li>Visual Studio Code</li><li>Visual Studio</li><li>KDevelop</li><li>Qt Creator</li><li>GCC</li><li>Visual C++</li><li>GitHub Copilot</li><li>Claude Code</li></ul>
+                        <div class="logos">
+                            <img src="./img/skills/200px-Visual_Studio_Code_1.35_icon.svg.png" alt="Visual Studio Code">
+                            <img src="./img/skills/VS.jpg" alt="Visual Studio">
+                            <img src="./img/skills/Crystal_Clear_app_kdevelop.svg.png" alt="KDevelop">
+                            <img src="./img/skills/gcc.png" alt="GCC">
+                            <img src="./img/skills/qtcreator.png" alt="Qt Creator">
+                            <img src="./img/skills/github-copilot.svg" alt="GitHub Copilot">
+                            <img src="./img/skills/claude-code-logo.svg" alt="Claude Code">
+                        </div>
+                    </div>
+                    <div class="card stack-card">
+                        <h4>Programmiersprachen</h4>
+                        <ul class="chips"><li>C++</li><li>C</li><li>Python</li></ul>
+                        <div class="logos">
+                            <img src="./img/skills/cpp_logo.png" alt="C++">
+                            <img src="./img/skills/clang.png" alt="C">
+                            <img src="./img/skills/python-logo@2x.png" alt="Python">
+                        </div>
+                    </div>
+                    <div class="card stack-card">
+                        <h4>Betriebssysteme</h4>
+                        <ul class="chips"><li>Windows</li><li>Linux</li></ul>
+                        <div class="logos">
+                            <img src="./img/skills/windows_logo_thumb1200_16-9.png" alt="Windows">
+                            <img src="./img/skills/linux-logo.png" alt="Linux">
+                        </div>
+                    </div>
+                    <div class="card stack-card">
+                        <h4>Versionsverwaltung, Build &amp; CI</h4>
+                        <ul class="chips"><li>Git</li><li>GitHub</li><li>GitLab</li><li>SVN</li><li>CMake</li><li>Conan</li><li>Jenkins</li></ul>
+                        <div class="logos">
+                            <img src="./img/skills/logo@2x.png" alt="Git">
+                            <img src="./img/skills/svn-name-banner.jpg" alt="SVN">
+                            <img src="./img/skills/Cmake-logo-header.png" alt="CMake">
+                            <img src="./img/skills/logo-conan.svg" alt="Conan">
+                            <img src="./img/skills/500px-Jenkins_logo_with_title.svg.png" alt="Jenkins">
+                        </div>
+                    </div>
+                    <div class="card stack-card">
+                        <h4>Dokumentation, Test &amp; Frameworks</h4>
+                        <ul class="chips"><li>Doxygen</li><li>Sphinx</li><li>Catch2</li><li>GoogleTest (gtest)</li><li>Qt</li><li>Qwt</li><li>ADTF</li></ul>
+                        <div class="logos">
+                            <img src="./img/skills/doxygen.png" alt="Doxygen">
+                            <img src="./img/skills/sphinxheader.png" alt="Sphinx">
+                            <img src="./img/skills/catch2-logo-small.png" alt="Catch2">
+                            <img src="./img/skills/Qt_logo_2016.svg.png" alt="Qt">
+                            <img src="./img/skills/adtf_logo.png" alt="ADTF">
+                        </div>
+                    </div>
+                    <div class="card stack-card">
+                        <h4>Projektmanagement &amp; Zusammenarbeit</h4>
+                        <ul class="chips"><li>Jira</li><li>Bitbucket</li><li>GitLab</li><li>Confluence</li><li>Redmine</li><li>Trac</li></ul>
+                        <div class="logos">
+                            <img src="./img/skills/Jira_logo.png" alt="Jira">
+                            <img src="./img/skills/bitbucket-atlassian-logo.svg" alt="Bitbucket">
+                            <img src="./img/skills/confluence_logo_landing1.png" alt="Confluence">
+                            <img src="./img/skills/redmine_logo_v1.png" alt="Redmine">
+                            <img src="./img/skills/Trac_logo.svg" alt="Trac">
+                        </div>
                     </div>
                 </div>
             </div>
-            <h2 class="menu">Senior Software Entwickler bei <a href="https://www.linkedin.com/company/audi-electronics-venture-gmbh/?originalSubdomain=de" target="_blank" class="intext">AUDI Electronics Venture GmbH</a></h2>
-            <div class="skillitem">
-                <div class="expitem">
-                    <h3 class="menu">Sept 2007 - Dez 2016</h3>
-                    <p>Software Architekt und Entwickler von dem Automotive Data and Time-Triggered Framework (<a href="https://support.digitalwerk.net/adtf/v2/adtf_sdk_html_docs/index.html" target="_blank">ADTF Version 2</a>).
-                       ADTF 2 war das erste offiziell auf dem Markt verfügbare Rapid Prototyping Werkzeug für angepasste Automotive Anwendungen, welches auf Windows und Linux mit demselben Software Code lief.
-                       Mehr Informationen sind zu finden unter: <a href="https://support.digitalwerk.net/adtf/v2/adtf_sdk_html_docs/index.html" target="_blank">ADTF 2 Documentation</a>.
-                     </p>
-                     <p>Software Architekt und Entwickler von Automotive Data and Time-Triggered Framework (<a href="https://support.digitalwerk.net/adtf/v3/guides/index.html" target="_blank">ADTF Version 3</a>). ADTF 3 ist ein vollständiges Redesign von ADTF 2 
-                        in Bezug auf Modern C++, verwendete Build Umgebung, const correct API, Interprozess Kommunikation, Verteilung und vieles mehr.
-                        Mehr Informationene sind zu finden unter: <a href="https://support.digitalwerk.net/adtf/v3/guides/index.html" target="_blank">ADTF 3 Documentation</a>.
-                     </p>
-                     <div class="usedskills">
-                        (C++98, C++03, C++11, C++14) - Microsoft Visual C++ 2003, Microsoft Visual C++ 2005, Microsoft Visual C++ 2008, Microsoft Visual C++ 2013, Microsoft Visual C++ 2015, gcc4, gcc5,
-                        CAN, LIN, Flexray, DirectShow, openGL, socket API, make, cmake
-                        Qt4, Qt5, <a href="https://support.digitalwerk.net/adtf/v2/adtf_sdk_html_docs/page_a_utils_sdk.html#sec_a_utils_test" target="_blank">ADTF Testing Framework</a>, googleTest
+        </section>
+
+        <section class="block alt" id="Erfahrungen">
+            <div class="wrap">
+                <h2 class="sec-title">Erfahrungen</h2>
+                <ol class="timeline">
+                    <li class="card">
+                        <div class="withimage">
+                            <div class="exptext">
+                                <span class="when">seit März 2021</span>
+                                <h3>Software Projekt bei <a href="https://www.lipowsky.de/" target="_blank">Lipowsky Industrie-Elektronik GmbH</a></h3>
+                                <p>Weiterentwicklung der Toolsuite zur Ansteuerung der <a href="https://www.lipowsky.de/lipo/produkte/lin-und-can-systeme/" target="_blank">BabyLIN Produktfamilie</a>.</p>
+                                <div class="usedskills">(C++20) - Qt6, cmake, GoogleTest, doxygen, QtCreator, LIN, CAN, ARXML, Gitea Actions, GitHub Copilot</div>
+                            </div>
+                            <a class="expimage" href="./img/lip_sessionconfv3.png" target="_blank"><img src="./img/lip_sessionconfv3.png" alt="Screenshot von SessionConf V3 (LINWorks)"></a>
+                        </div>
+                    </li>
+                    <li class="card">
+                        <div class="withimage">
+                            <div class="exptext">
+                                <span class="when">Okt 2020 - Dez 2026</span>
+                                <h3>Software Projekt bei <a href="https://www.digitalwerk.net" target="_blank">Digitalwerk GmbH</a></h3>
+                                <p>Entwicklung und Support von Komponenten für <a href="https://support.digitalwerk.net/adtf/v3/guides/index.html" target="_blank">ADTF (Automotive Data and Time-Triggered Framework)</a>,
+                                    ein C++ Simulation Framework, Rapid Prototyping-, Test- und Messwerkzeug.</p>
+                                <div class="usedskills">(C++20) - Qt5, Qwt, cmake, catch2, doxygen, QML, Linux, GitHub Copilot</div>
+                            </div>
+                            <a class="expimage" href="./img/adtf_launcher.png" target="_blank"><img src="./img/adtf_launcher.png" alt="Screenshot von ADTF mit Stream Display, Video View, Plot View und File Explorer"></a>
+                        </div>
+                    </li>
+                    <li class="card">
+                        <span class="when">Jan 2020 - Mai 2020</span>
+                        <h3>Senior Software Entwickler bei <a href="https://www.audi.de" target="_blank">AUDI AG</a></h3>
+                        <p>Product Owner von FEP SDK 2 und FEP SDK 3 (Functional Engineering Platform). FEP ist ein Simulationsframework zur Entwicklung von Verteilten Systemen, Test Applikationen und szenen-basierten Simulationen.
+                           Mehr Informationen sind zu finden unter: <a href="https://github.com/audi/fep3_sdk" target="_blank">FEP 3 SDK</a> und <a href="https://github.com/audi/fep_sdk" target="_blank">FEP 2 SDK</a>.</p>
+                        <div class="usedskills">(C++11, C++14) - Microsoft Visual C++ 2015, gcc4, gcc5, socket API, cmake, RTI DDS, FAST RTPS, googleTest</div>
+                    </li>
+                    <li class="card">
+                        <span class="when">Jan 2017 - Dez 2019</span>
+                        <h3>Senior Software Entwickler bei <a href="https://www.linkedin.com/company/audi-electronics-venture-gmbh/?originalSubdomain=de" target="_blank">AUDI Electronics Venture GmbH</a></h3>
+                        <p>Product Owner von FEP SDK 2 und FEP SDK 3 (Functional Engineering Platform). FEP ist ein Simulationsframework zur Entwicklung von Verteilten Systemen, Test Applikationen und szenen-basierten Simulationen.
+                            Mehr Informationen sind zu finden unter: <a href="https://github.com/audi/fep3_sdk" target="_blank">FEP 3 SDK</a> und <a href="https://github.com/audi/fep_sdk" target="_blank">FEP 2 SDK</a>.</p>
+                        <p>Product Owner und Software Architekt verschiedener Tool-Erweiterungen und Anbindungen unter Verwendung der FEP Signalübertragungstechnologie
+                            (FEP <a href="https://support.digitalwerk.net/adtf/v3/guides/index.html" target="_blank">ADTF</a>Interface, FEP Utilities to control the FEP System, FEP FMI Interface).</p>
+                        <div class="usedskills">(C++11, C++14) - Microsoft Visual C++ 2013, Microsoft Visual C++ 2015, gcc4, gcc5, socket API, cmake, RTI DDS, FAST RTPS, Qt5, googleTest</div>
+                    </li>
+                    <li class="card">
+                        <span class="when">Sept 2007 - Dez 2016</span>
+                        <h3>Senior Software Entwickler bei <a href="https://www.linkedin.com/company/audi-electronics-venture-gmbh/?originalSubdomain=de" target="_blank">AUDI Electronics Venture GmbH</a></h3>
+                        <p>Software Architekt und Entwickler von dem Automotive Data and Time-Triggered Framework (<a href="https://support.digitalwerk.net/adtf/v2/adtf_sdk_html_docs/index.html" target="_blank">ADTF Version 2</a>).
+                           ADTF 2 war das erste offiziell auf dem Markt verfügbare Rapid Prototyping Werkzeug für angepasste Automotive Anwendungen, welches auf Windows und Linux mit demselben Software Code lief.
+                           Mehr Informationen sind zu finden unter: <a href="https://support.digitalwerk.net/adtf/v2/adtf_sdk_html_docs/index.html" target="_blank">ADTF 2 Documentation</a>.</p>
+                        <p>Software Architekt und Entwickler von Automotive Data and Time-Triggered Framework (<a href="https://support.digitalwerk.net/adtf/v3/guides/index.html" target="_blank">ADTF Version 3</a>). ADTF 3 ist ein vollständiges Redesign von ADTF 2
+                            in Bezug auf Modern C++, verwendete Build Umgebung, const correct API, Interprozess Kommunikation, Verteilung und vieles mehr.
+                            Mehr Informationene sind zu finden unter: <a href="https://support.digitalwerk.net/adtf/v3/guides/index.html" target="_blank">ADTF 3 Documentation</a>.</p>
+                        <div class="usedskills">(C++98, C++03, C++11, C++14) - Microsoft Visual C++ 2003, Microsoft Visual C++ 2005, Microsoft Visual C++ 2008, Microsoft Visual C++ 2013, Microsoft Visual C++ 2015, gcc4, gcc5,
+                            CAN, LIN, Flexray, DirectShow, openGL, socket API, make, cmake
+                            Qt4, Qt5, <a href="https://support.digitalwerk.net/adtf/v2/adtf_sdk_html_docs/page_a_utils_sdk.html#sec_a_utils_test" target="_blank">ADTF Testing Framework</a>, googleTest</div>
+                    </li>
+                    <li class="card">
+                        <span class="when">Jun 2005 - Aug 2007</span>
+                        <h3>Junior Software Entwickler bei <a href="https://www.linkedin.com/company/audi-electronics-venture-gmbh/?originalSubdomain=de" target="_blank">AUDI Electronics Venture GmbH</a></h3>
+                        <p>Entwickler im DevOps-Team des Automotive Data and Time-Triggered Frameworks (ADTF Version 1), auf dessen Basis war es AUDI erstmals möglich Video Frames und CAN Nachrichten
+                            zeitsynchron und gleichzeitig in eine einzige streaming-basierte Messdatei aufzuzeichnen (auch Drive Recorder genannt).</p>
+                        <p>Entwickler im DevOps-Team des Automotive Data and Time-Triggered Frameworks (ADTF Version 2).
+                           ADTF 2 war das erste offiziell auf dem Markt verfügbare Rapid Prototyping Werkzeug für angepasste Automotive Anwendungen, welches auf Windows und Linux mit demselben Software Code lief.
+                           Mehr Informationen sind zu finden unter: <a href="https://support.digitalwerk.net/adtf/v2/adtf_sdk_html_docs/index.html" target="_blank">ADTF 2 Documentation</a>.</p>
+                        <p>Entwicklung und Erweiterung einer cross platform C++-Bibliothek für Threading, String-Operations, Filesystem Zugriffe und Socket I/O (und vieles mehr).
+                            Mehr Informationen sind zu finden unter: <a href="https://support.digitalwerk.net/adtf/v2/adtf_sdk_html_docs/page_a_utils_sdk.html" target="_blank">ADTF Utils Library Documentation</a>.</p>
+                        <div class="usedskills">(C++98, C++03) - Microsoft Visual C++ 2003, Microsoft Visual C++ 2005 , gcc4, MFC Framework,
+                            CAN, LIN, DirectShow, openGL, socket API, Qt4, <a href="https://support.digitalwerk.net/adtf/v2/adtf_sdk_html_docs/page_a_utils_sdk.html#sec_a_utils_test" target="_blank">ADTF Testing Framework</a></div>
+                    </li>
+                    <li class="card">
+                        <span class="when">Mai 2004 - Mai 2005</span>
+                        <h3>Junior Software Entwickler bei <a href="https://www.linkedin.com/company/audi-electronics-venture-gmbh/?originalSubdomain=de" target="_blank">AUDI Electronics Venture GmbH</a></h3>
+                        <p>Unterstützung bei der Weiterentwicklung eines Microsoft Excel VBScripting Werkzeugs zur Verwaltung und Zeiterfassung von Projektzeiten zur Abrechnung.</p>
+                        <p>Entwicklung von MATLAB S-Functions in C++, welche Teil einer Data Dictionary Anwendung zur Parametrierung von Simulink Modellen sind.</p>
+                        <p>DevOps für MATLAB-figure Skripte zur Unterstützung der Adaptive Cruise Control Entwicklung.</p>
+                        <p>Weiterentwicklung von NI LabView Modellen für nutzerdefinierte CAN Bus Signalvisualisierungen und Datenanalysewerkzeuge.</p>
+                        <div class="usedskills">(C++98, C++03) - Microsoft Visual C++ 2003, Microsoft Visual C++ 2005, Microsoft VBScript, ODBC, MATLAB m-script, MATLAB m-figure library, MFC Framework,
+                            CAN, NI LABView, Vector tooling</div>
+                    </li>
+                    <li class="card">
+                        <span class="when">Dez 2003 - Mär 2004</span>
+                        <h3>Software Projekt bei <a href="http://www.ener.de/" target="_blank">ENERElektronik GmbH</a></h3>
+                        <p>Programmierung eines Datenanalyse- und Visualisierungswerkzeugs zur Wiederverwendung der Daten aus archivierten Backup-Dateien.</p>
+                        <div class="usedskills">Microsoft Visual Studio 6, Microsoft Visual Basic 6</div>
+                    </li>
+                    <li class="card">
+                        <span class="when">Mai 2002 - Jul 2002</span>
+                        <h3>Werkstudent bei <a href="https://www.infineon.com/" target="_blank">Infineon Technologies AG</a></h3>
+                        <p>Programmierung einer Test- und Visualisierungssoftware, um statistische Tests mit einem einfachen Onboard Zufallszahlengenerator durchzuführen.</p>
+                        <div class="usedskills">(C++98) - Microsoft Visual C++ 6, Microsoft Visual Studio 6, Microsoft Windows API</div>
+                    </li>
+                    <li class="card">
+                        <span class="when">Aug 2001 - Apr 2002</span>
+                        <h3>Werkstudent bei <a href="https://de.wikipedia.org/wiki/PC-Ware" target="_blank">PC WARE Information Technologies AG</a></h3>
+                        <p>Programmierung von Dateikonvertierungswerkzeugen zur Umwandlung von zuliefererspezifischen Produktkatalogformaten (XML, BMEcat, ...)
+                        in CSV, um diese dann in die Produktdatenbank zu importieren.</p>
+                        <div class="usedskills">Microsoft Visual Studio 6, Microsoft Visual Basic 6</div>
+                    </li>
+                    <li class="card">
+                        <span class="when">Oct 2000 - Feb 2001</span>
+                        <h3>Praktikum bei <a href="https://www.scan.co.uk/info/aboutus" target="_blank">SCAN Computers</a></h3>
+                        <p>Unterstützung der WEB-Entwicklungsabteilung bei der Programmierung von Konvertierungs- und Importwerkzeugen von zuliefererspezifischen Produktkatalogen
+                            in die Produktkatalogdatenbank.</p>
+                        <div class="usedskills">Microsoft Visual Studio 6, Microsoft Visual Basic 6, SQL Server 7.0</div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="block" id="Ausbildung">
+            <div class="wrap">
+                <h2 class="sec-title">Ausbildung</h2>
+                <ol class="timeline">
+                    <li class="card">
+                        <span class="when">Feb 2004</span>
+                        <h3>Bachelor of Science</h3>
+                        <p>Teilnahme an dem Studentenaustauschprogramm am <a href="https://www.bolton.ac.uk/" target="_blank">Bolton Institute of Technology (heute University of Bolton)</a> im Studienjahr 2000/2001.</p>
+                    </li>
+                    <li class="card">
+                        <span class="when">Jul 2003</span>
+                        <h3>Diplom Informatiker</h3>
+                        <p><a href="https://www.htwk-leipzig.de/" target="_blank">HTWK - Hochschule für Technik, Wirtschaft und Kultur Leipzig</a></p>
+                        <p>Diplomarbeit bei <a href="https://www.infineon.com/" target="_blank">Infineon Technologies AG</a>: Entwicklung einer Hardwarearchitektur für einen AES-Coprozessor.</p>
+                    </li>
+                    <li class="card">
+                        <span class="when">Jul 1997</span>
+                        <h3>Abitur</h3>
+                        <p><a href="https://www.sachsen.schule/~gymengel/index.php?homepage/startseite" target="_blank">Gymnasium Engelsdorf</a></p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="block alt" id="Interessen">
+            <div class="wrap">
+                <h2 class="sec-title">Interessen</h2>
+                <p class="prose">Ich verbringe gerne Zeit mit meiner Familie und bin begeisterter Ruderer beim <a href="https://drci.de" target="_blank">Donau Ruder Club Ingolstadt e.V</a>.
+                Dort kümmere ich mich um die IT, den Social Media Auftritt des Clubs und rudere viele Kilometer auf unserer schönen Donau in Ingolstadt im Mannschaftsboot oder Einer.
+                Seit September 2025 bin ich zusätzlich Co-Trainer der DRCI-Jugendmannschaft, um auch bei jungen Menschen die Begeisterung für diesen Sport zu wecken.
+                Für mich ist das faszinierendste Boot ein <a href="https://www.youtube.com/watch?v=mxNThmWIYYU&amp;t=84" target="_blank">2- (Zweier ohne Steuermann)</a>,
+                da man sich hierbei zu 100% auf seinen Ruderpartner verlassen muss.</p>
+            </div>
+        </section>
+
+        <section class="block" id="Impressum">
+            <div class="wrap">
+                <h2 class="sec-title">Impressum</h2>
+                <div class="imprint-grid">
+                    <div class="card">
+                        <p style="margin-top:0">Verantwortlich für den Inhalt dieses Webauftritts ist:</p>
+                        <p class="contact-name">Dipl.-Inf. Pierre Voigtländer</p>
+                        <p>Kothauer Str. 59<br>85053 Ingolstadt</p>
+                        <p>+49-162-5878472<br>
+                        <a href="mailto:mail@cppdev.de">mail@cppdev.de</a><br>
+                        Datenschutz: <a href="mailto:mail@cppdev.de">mail@cppdev.de</a></p>
                     </div>
+                    <p class="disclaimer"><b>Haftungsausschluss:</b> Inhalte fremder Webseiten, auf die ich direkt oder indirekt verweise (durch „Hyperlinks“ oder „Deeplinks“),
+                         liegen außerhalb meines Verantwortungsbereiches und mache ich mir nicht zu Eigen. Zum Zeitpunkt der Linksetzung waren für mich keine illegalen Inhalte
+                         auf den verlinkten Webseiten erkennbar. Da ich auf die aktuelle und zukünftige Gestaltung der Inhalte der verlinkten Webseiten keinerlei Einfluss habe,
+                         distanziere ich mich ausdrücklich von allen Inhalten verlinkter Webseiten, die nach der Linksetzung verändert wurden.
+                         Für alle Inhalte und insbesondere für Schäden, die aus der Nutzung der in den verlinkten Webseiten aufrufbaren Informationen entstehen,
+                         haftet allein der Anbieter der Seite, auf welche verlinkt wurde. Erhalte ich von illegalen, rechtswidrigen oder fehlerhaften Inhalten auf den Webseiten Kenntnis,
+                         die ich verlinke, werde ich die Verlinkung aufheben.</p>
                 </div>
             </div>
-            <h2 class="menu">Junior Software Entwickler bei <a href="https://www.linkedin.com/company/audi-electronics-venture-gmbh/?originalSubdomain=de" target="_blank" class="intext">AUDI Electronics Venture GmbH</a></h2>
-            <div class="skillitem">
-                <div class="expitem">
-                    <h3 class="menu">Jun 2005 - Aug 2007</h3>
-                    <p>Entwickler im DevOps-Team des Automotive Data and Time-Triggered Frameworks (ADTF Version 1), auf dessen Basis war es AUDI erstmals möglich Video Frames und CAN Nachrichten
-                        zeitsynchron und gleichzeitig in eine einzige streaming-basierte Messdatei aufzuzeichnen (auch Drive Recorder genannt).
-                    </p>
-                    <p>Entwickler im DevOps-Team des Automotive Data and Time-Triggered Frameworks (ADTF Version 2).
-                       ADTF 2 war das erste offiziell auf dem Markt verfügbare Rapid Prototyping Werkzeug für angepasste Automotive Anwendungen, welches auf Windows und Linux mit demselben Software Code lief.
-                       Mehr Informationen sind zu finden unter: <a href="https://support.digitalwerk.net/adtf/v2/adtf_sdk_html_docs/index.html" target="_blank">ADTF 2 Documentation</a>.
-                     </p>
-                     <p>Entwicklung und Erweiterung einer cross platform C++-Bibliothek für Threading, String-Operations, Filesystem Zugriffe und Socket I/O (und vieles mehr).
-                        Mehr Informationen sind zu finden unter: <a href="https://support.digitalwerk.net/adtf/v2/adtf_sdk_html_docs/page_a_utils_sdk.html" target="_blank">ADTF Utils Library Documentation</a>.
-                     </p>
-                     <div class="usedskills">
-                        (C++98, C++03) - Microsoft Visual C++ 2003, Microsoft Visual C++ 2005 , gcc4, MFC Framework, 
-                        CAN, LIN, DirectShow, openGL, socket API, Qt4, <a href="https://support.digitalwerk.net/adtf/v2/adtf_sdk_html_docs/page_a_utils_sdk.html#sec_a_utils_test" target="_blank">ADTF Testing Framework</a>
-                    </div>
-                </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="wrap">
+                <span>© Pierre Voigtländer · cppDev</span>
+                <span><a href="#Impressum">Impressum</a> · <a href="./index.html">English</a></span>
             </div>
-            <h2 class="menu">Junior Software Entwickler bei <a href="https://www.linkedin.com/company/audi-electronics-venture-gmbh/?originalSubdomain=de" target="_blank" class="intext">AUDI Electronics Venture GmbH</a></h2>
-            <div class="skillitem">
-                <div class="expitem">
-                    <h3 class="menu">Mai 2004 - Mai 2005</h3>
-                    <p>Unterstützung bei der Weiterentwicklung eines Microsoft Excel VBScripting Werkzeugs zur Verwaltung und Zeiterfassung von Projektzeiten zur Abrechnung.</p>
-                    <p>Entwicklung von MATLAB S-Functions in C++, welche Teil einer Data Dictionary Anwendung zur Parametrierung von Simulink Modellen sind.</p>
-                    <p>DevOps für MATLAB-figure Skripte zur Unterstützung der Adaptive Cruise Control Entwicklung.</p>
-                    <p>Weiterentwicklung von NI LabView Modellen für nutzerdefinierte CAN Bus Signalvisualisierungen und Datenanalysewerkzeuge.</p>
-                    <div class="usedskills">
-                        (C++98, C++03) - Microsoft Visual C++ 2003, Microsoft Visual C++ 2005, Microsoft VBScript, ODBC, MATLAB m-script, MATLAB m-figure library, MFC Framework,
-                        CAN, NI LABView, Vector tooling
-                    </div>
-                </div>
-            </div>
-            <h2 class="menu">Software Projekt bei <a href="http://www.ener.de/" target="_blank" class="intext">ENERElektronik GmbH</a></h2>
-            <div class="skillitem">
-                <div class="expitem">
-                    <h3 class="menu">Dez 2003 - Mär 2004</h3>
-                    <p>Programmierung eines Datenanalyse- und Visualisierungswerkzeugs zur Wiederverwendung der Daten aus archivierten Backup-Dateien.
-                    </p>
-                    <div class="usedskills">
-                    Microsoft Visual Studio 6, Microsoft Visual Basic 6
-                    </div>
-                </div>
-            </div>
-            <h2 class="menu">Werkstudent bei <a href="https://www.infineon.com/" target="_blank" class="intext">Infineon Technologies AG</a></h2>
-            <div class="skillitem">
-                <div class="expitem">
-                    <h3 class="menu">Mai 2002 - Jul 2002</h3>
-                    <p>Programmierung einer Test- und Visualisierungssoftware, um statistische Tests mit einem einfachen Onboard Zufallszahlengenerator durchzuführen.</p>
-                    <div class="usedskills">
-                        (C++98) - Microsoft Visual C++ 6, Microsoft Visual Studio 6, Microsoft Windows API
-                    </div>
-                </div>
-            </div>
-            <h2 class="menu">Werkstudent bei <a href="https://de.wikipedia.org/wiki/PC-Ware" target="_blank" class="intext">PC WARE Information Technologies AG</a></h2>
-            <div class="skillitem">
-                <div class="expitem">
-                    <h3 class="menu">Aug 2001 - Apr 2002</h3>
-                    <p>Programmierung von Dateikonvertierungswerkzeugen zur Umwandlung von zuliefererspezifischen Produktkatalogformaten (XML, BMEcat, ...)
-                    in CSV, um diese dann in die Produktdatenbank zu importieren.
-                    </p>
-                    <div class="usedskills">
-                    Microsoft Visual Studio 6, Microsoft Visual Basic 6
-                    </div>
-                </div>
-            </div>
-            <h2 class="menu">Praktikum bei <a href="https://www.scan.co.uk/info/aboutus" target="_blank" class="intext">SCAN Computers</a></h2>
-            <div class="skillitem">
-                <div class="expitem">
-                    <h3 class="menu">Oct 2000 - Feb 2001</h3>
-                    <p>Unterstützung der WEB-Entwicklungsabteilung bei der Programmierung von Konvertierungs- und Importwerkzeugen von zuliefererspezifischen Produktkatalogen
-                        in die Produktkatalogdatenbank.
-                    </p>
-                    <div class="usedskills">
-                    Microsoft Visual Studio 6, Microsoft Visual Basic 6, SQL Server 7.0
-                    </div>
-                </div>
-            </div>
-            <br>
-        </div>
-        <div class="bluetotop">
-            <a class="totop" href="./index_de.html#top"><img src="./img/links/arrow.png" alt="Kontakt" width="30px" height="17px" style="padding-left:10px"></a>
-        </div>
-        <div class="white">
-            <a name="Education"></a>
-            <h1 class="menu">Ausbildung</h1>
-            
-            <h2 class="menu">Bachelor of Science</h2>
-            <div class="skillitem">
-                <div class="expitem">
-                    <h3 class="menu">Feb 2004</h3>
-                    <p>Teilnahme an dem Studentenaustauschprogramm am <a href="https://www.bolton.ac.uk/" target="_blank">Bolton Institute of Technology (heute University of Bolton)</a> im Studienjahr 2000/2001.
-                    </p>
-                </div>
-            </div>
-            <h2 class="menu">Diplom Informatiker</h2>
-            <div class="skillitem">
-                <div class="expitem">
-                    <h3 class="menu">Jul 2003</h3>
-                    <p><a href="https://www.htwk-leipzig.de/" target="_blank" class="intext">HTWK - Hochschule für Technik, Wirtschaft und Kultur Leipzig</a></p>
-                    <p>Diplomarbeit bei <a href="https://www.infineon.com/" target="_blank" class="intext">Infineon Technologies AG</a>: Entwicklung einer Hardwarearchitektur für einen AES-Coprozessor.
-                    </p>
-                </div>
-            </div>
-            <h2 class="menu">Abitur</h2>
-            <div class="skillitem">
-                <div class="expitem">
-                    <h3 class="menu">Jul 1997</h3>
-                    <p><a href="https://www.sachsen.schule/~gymengel/index.php?homepage/startseite" target="_blank" class="intext">Gymnasium Engelsdorf</a></p>
-                </div>
-            </div>
-            <br>
-        </div>
-        <div class="bluetotop">
-            <a class="totop" href="./index_de.html#top"><img src="./img/links/arrow.png" alt="Kontakt" width="30px" height="17px" style="padding-left:10px"></a>
-        </div>
-        <div class="white">
-            <a name="Interessen"></a>
-            <h1 class="menu">Interessen</h1>
-            Ich verbringe gerne Zeit mit meiner Familie und bin begeisterter Ruderer beim <a href="https://drci.de" target="_blank" class="intext">Donau Ruder Club Ingolstadt e.V</a>.
-            Dort kümmere ich mich um die IT, den Social Media Auftritt des Clubs und rudere viele Kilometer auf unserer schönen Donau in Ingolstadt im Mannschaftsboot oder Einer.
-            Seit September 2025 bin ich zusätzlich Co-Trainer der DRCI-Jugendmannschaft, um auch bei jungen Menschen die Begeisterung für diesen Sport zu wecken.
-            Für mich ist das faszinierendste Boot ein <a href="https://www.youtube.com/watch?v=mxNThmWIYYU&t=84" target="_blank" class="intext">2- (Zweier ohne Steuermann)</a>,
-            da man sich hierbei zu 100% auf seinen Ruderpartner verlassen muss.
-            <br>
-            <br>
-        </div>
-        <div class="bluetotop">
-            <a class="totop" href="./index_de.html#top"><img src="./img/links/arrow.png" alt="Kontakt" width="30px" height="17px" style="padding-left:10px"></a>
-        </div>
-        <div class="white">
-            <a name="Impressum"></a>
-            <h1 class="menu">Impressum</h1>
-            Verantwortlich für den Inhalt dieses Webauftritts ist:<br>
-            <table>
-                <tr>
-                    <td colspan="2"><div class="address">Dipl.-Inf. Pierre Voigtländer</div></td>
-                </tr>
-                <tr>
-                    <td><img src="./img/links/mail.jpg" alt="address" height="20"><br><br></td>
-                    <td><div class="address">Kothauer Str. 59<br>85053 Ingolstadt</div></td>
-                </tr>
-                <tr>
-                    <td><img src="./img/links/phone.png" alt="phone" height="20"></td>
-                    <td><div class="address">+49-162-5878472</div></td>
-                </tr>
-                <tr>
-                    <td><img src="./img/links/email.png" alt="email" height="20"></td>
-                    <td><div class="address"><a class="intext" href="mailto:mail@cppdev.de">mail@cppdev.de</a></div></td>
-                </tr>
-                <tr>
-                    <td><img src="./img/links/email.png" alt="email" height="20"></td>
-                    <td><div class="address">Datenschutz: <a class="intext" href="mailto:mail@cppdev.de">mail@cppdev.de</a></div></td>
-                </tr>
-            </table>
-            <br><br>
-            <div class="disclaimer">
-                <b>Haftungsausschluss:</b> Inhalte fremder Webseiten, auf die ich direkt oder indirekt verweise (durch „Hyperlinks“ oder „Deeplinks“), 
-                 liegen außerhalb meines Verantwortungsbereiches und mache ich mir nicht zu Eigen. Zum Zeitpunkt der Linksetzung waren für mich keine illegalen Inhalte
-                 auf den verlinkten Webseiten erkennbar. Da ich auf die aktuelle und zukünftige Gestaltung der Inhalte der verlinkten Webseiten keinerlei Einfluss habe,
-                 distanziere ich mich ausdrücklich von allen Inhalten verlinkter Webseiten, die nach der Linksetzung verändert wurden.
-                 Für alle Inhalte und insbesondere für Schäden, die aus der Nutzung der in den verlinkten Webseiten aufrufbaren Informationen entstehen,
-                 haftet allein der Anbieter der Seite, auf welche verlinkt wurde. Erhalte ich von illegalen, rechtswidrigen oder fehlerhaften Inhalten auf den Webseiten Kenntnis,
-                 die ich verlinke, werde ich die Verlinkung aufheben.
-            </div>
-            <br><br>
-        </div>
-        <div class="bluetotop">
-            <a class="totop" href="./index_de.html#top"><img src="./img/links/arrow.png" alt="Kontakt" width="30px" height="17px" style="padding-left:10px"></a>
-        </div>
+        </footer>
+
+        <a class="to-top" href="#top" aria-label="Nach oben"><svg><use href="#i-up"/></svg></a>
         <script src="./js/expimage.js"></script>
     </body>
 </html>
-
