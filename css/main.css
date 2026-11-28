@@ -19,7 +19,7 @@ nav.blue
 div.white
 {
     background-color: white;
-    min-width: 260;
+    min-width: 260px;
 }
 div.blue
 {
@@ -166,4 +166,76 @@ li.menulink {
     font-size: 1.3em;
     line-height: 1.4em;
     color: rgb(255, 255, 255);
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Phones and small tablets */
+@media (max-width: 700px) {
+    body {
+        width: auto;
+        margin: 16px;
+        font-size: 100%;
+    }
+    div.white {
+        min-width: 0;
+    }
+    nav table, nav tbody, nav tr, nav td {
+        display: block;
+    }
+    nav ul li, footer ul li, p ul li {
+        margin-left: 0;
+        margin-right: 8px;
+    }
+    nav li.mytitle {
+        font-size: 1.1em;
+        line-height: 1.4em;
+    }
+    nav li.mysurname {
+        display: block;
+        font-size: 1.4em;
+        line-height: 1.6em;
+    }
+    nav li.menulink {
+        display: inline-block;
+        font-size: 1.1em;
+        margin: 4px 8px;
+    }
+    nav img[alt="Home"] {
+        width: 120px;
+    }
+    img[src$="me.jpg"] {
+        height: auto;
+        width: 40%;
+    }
+    h1.menu {
+        font-size: 1.4em;
+        line-height: 1.3em;
+    }
+    h2.menu {
+        font-size: 1.1em;
+        line-height: 1.3em;
+    }
+    div.skillitem {
+        padding-left: 0;
+    }
+    div.skillitem > img {
+        width: auto;
+        height: auto;
+        max-height: 50px;
+        max-width: 40%;
+        padding: 6px 10px 6px 0 !important;
+        vertical-align: middle;
+    }
+    div.skillitem > br {
+        display: none;
+    }
+    div.usedskills {
+        line-height: 1.3em;
+    }
+    div.disclaimer {
+        line-height: 1.3em;
+    }
 }
