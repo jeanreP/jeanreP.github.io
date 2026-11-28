@@ -19,7 +19,7 @@ nav.blue
 div.white
 {
     background-color: white;
-    min-width: 260;
+    min-width: 260px;
 }
 div.blue
 {
@@ -162,8 +162,203 @@ li.mysurname {
     line-height: 2em;
     color: rgb(0, 66, 128);
 }
+li.myheadline {
+    display: block;
+    font-size: 1.5em;
+    line-height: 1.5em;
+    margin-bottom: 6px;
+    color: rgb(0, 66, 128);
+}
+/* Intro paragraphs stay in a column beside the photo (not under it) */
+div.intro {
+    overflow: hidden;
+}
+div.intro p:first-child {
+    margin-top: 0; /* first line starts level with the top of the photo */
+}
+div.whitewithheight h3.menu {
+    clear: both;
+    padding-top: 0.5em;
+}
+ul.focus {
+    overflow: hidden; /* keep the bullets clear of the floated photo */
+    margin-top: 0.5em;
+    padding-left: 1.5em;
+}
+/* Technical Stack: text list first, then small, even logos */
+ul.stacklist li {
+    margin-bottom: 0.3em;
+}
+div.techstack > img {
+    width: auto;
+    height: auto;
+    max-height: 40px;
+    max-width: 160px;
+    padding: 0 !important;
+    margin: 0 20px 14px 0;
+    vertical-align: middle;
+}
+/* These two image files have a lot of white space around the logo: crop it */
+div.techstack > img[alt="Windows"] {
+    width: 105px;
+    height: 40px;
+    max-width: none;
+    object-fit: cover;
+}
+div.techstack > img[alt="Linux"] {
+    width: 95px;
+    height: 44px;
+    max-width: none;
+    object-fit: cover;
+}
+div.techstack > img[alt="GitHub Copilot"] {
+    height: 36px;
+}
+div.techstack > img[alt="Claude Code"] {
+    width: 170px;
+    max-width: none;
+}
+/* Experience entry with a screenshot exactly as tall as its text */
+div.withimage {
+    display: flex;
+    align-items: stretch;
+    gap: 16px;
+}
+div.exptext {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+a.expimage {
+    position: relative;
+    flex: 0 0 auto;
+    width: 25%; /* fallback; a small script sets the exact width from the text height */
+    max-width: 40%;
+}
+a.expimage img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: left top;
+}
 li.menulink {
     font-size: 1.3em;
     line-height: 1.4em;
     color: rgb(255, 255, 255);
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Phones and small tablets */
+@media (max-width: 700px) {
+    body {
+        width: auto;
+        margin: 16px;
+        font-size: 100%;
+    }
+    div.white {
+        min-width: 0;
+    }
+    nav table, nav tbody, nav tr, nav td {
+        display: block;
+    }
+    nav ul li, footer ul li, p ul li {
+        margin-left: 0;
+        margin-right: 8px;
+    }
+    nav li.mytitle {
+        font-size: 1.1em;
+        line-height: 1.4em;
+    }
+    nav li.mysurname {
+        display: block;
+        font-size: 1.4em;
+        line-height: 1.6em;
+    }
+    nav li.myheadline {
+        font-size: 1.1em;
+        line-height: 1.4em;
+        margin-bottom: 8px;
+    }
+    div.intro {
+        overflow: visible; /* on phones the text flows around the photo */
+    }
+    nav li.menulink {
+        display: inline-block;
+        font-size: 1.1em;
+        margin: 4px 8px;
+    }
+    nav img[alt="Home"] {
+        width: 120px;
+    }
+    img[src$="me.jpg"] {
+        height: auto;
+        width: 40%;
+    }
+    h1.menu {
+        font-size: 1.4em;
+        line-height: 1.3em;
+    }
+    h2.menu {
+        font-size: 1.1em;
+        line-height: 1.3em;
+    }
+    div.skillitem {
+        padding-left: 0;
+    }
+    div.skillitem > img {
+        width: auto;
+        height: auto;
+        max-height: 50px;
+        max-width: 40%;
+        padding: 6px 10px 6px 0 !important;
+        vertical-align: middle;
+    }
+    div.skillitem > br {
+        display: none;
+    }
+    div.techstack > img {
+        max-height: 32px;
+        max-width: 35%;
+        padding: 0 !important;
+        margin: 0 14px 10px 0;
+    }
+    div.techstack > img[alt="Windows"] {
+        width: 84px;
+        height: 32px;
+        max-width: none;
+    }
+    div.techstack > img[alt="Linux"] {
+        width: 76px;
+        height: 35px;
+        max-width: none;
+    }
+    div.techstack > img[alt="GitHub Copilot"] {
+        height: 28px;
+    }
+    div.withimage {
+        display: block;
+    }
+    a.expimage {
+        display: block;
+        width: auto !important;
+        max-width: none;
+        margin-top: 10px;
+    }
+    a.expimage img {
+        position: static;
+        height: auto;
+    }
+    div.techstack > img[alt="Claude Code"] {
+        width: 140px;
+    }
+    div.usedskills {
+        line-height: 1.3em;
+    }
+    div.disclaimer {
+        line-height: 1.3em;
+    }
 }
